@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo App - json-server 対応版</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Todo リスト（json-server 対応）</h1>
+
+    <form id="add-form" class="add-form">
+      <input id="todo-input" type="text" placeholder="やることを入力して Enter または追加ボタン" autocomplete="off" />
+      <!-- autocomplete="off" 過去に入力した氏名やメールアドレス、パスワードなどを自動で表示させないようにする設定 セキュリティの向上（機密情報の漏洩を防ぐ）。
+      ログイン情報などの自動入力が意図しない動作を引き起こす場合への対応。-->
+      <button type="submit" id="add-btn">追加</button>
+    </form>
+
+    <div id="status" class="status" aria-live="polite"></div>
+
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <template id="item-template">
+      <li class="todo-item">
+        <label class="check-wrap">
+          <input type="checkbox" class="toggle-complete" />
+        </label>
+        <span class="title"></span>
+        <div class="controls">
+          <button class="edit-btn" title="編集">編集</button>
+          <button class="delete-btn" title="削除">削除</button>
+        </div>
+      </li>
+    </template>
+
+    <footer class="note">
+      <small>このアプリは開発用の <code>json-server</code>（http://localhost:5000）を想定しています。</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

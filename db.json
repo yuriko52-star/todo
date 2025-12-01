@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Hello World",
+      "author": "John Doe"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "body": "Nice post!",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "John Doe"
+  },
+  "items": [
+    {
+      "id": "7f43",
+      "title": "ご飯を作る",
+      "completed": false
+    },
+    {
+      "id": "e562",
+      "title": "お風呂に入る",
+      "completed": false
+    },
+    {
+      "id": "ce0d",
+      "title": "本を読む",
+      "completed": false
+    }
+  ]
+}

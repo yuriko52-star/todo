@@ -1,0 +1,48 @@
+:root{
+  --bg:#fbfbfd;
+  --card:#fff;
+  --text:#222;
+  --muted:#666;
+  --accent:#4f46e5;
+  --danger:#ef4444;
+  --ok:#10b981;
+}
+*{box-sizing:border-box}
+body{
+  font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Segoe UI", Roboto, "YuGothic", "Noto Sans JP", "Meiryo", sans-serif;
+  background: linear-gradient(180deg, #f7f8fc 0%, #ffffff 100%);
+  color:var(--text);
+  margin:0;
+  padding:24px;
+}
+.container{
+  max-width:760px;
+  margin:0 auto;
+  background:var(--card);
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 6px 24px rgba(16,24,40,0.06);
+}
+h1{margin:0 0 12px 0;font-size:20px}
+.add-form{display:flex;gap:8px;margin-bottom:12px}
+#todo-input{
+  flex:1;padding:10px 12px;border:1px solid #e6e6ef;border-radius:8px;font-size:14px;
+}
+#add-btn{
+  padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer;
+}
+.status{min-height:20px;color:var(--muted);margin-bottom:12px;font-size:13px}
+.todo-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.todo-item{
+  display:flex;align-items:center;gap:12px;padding:10px;border-radius:8px;border:1px solid #eef0ff;
+}
+.check-wrap{display:inline-flex;align-items:center}
+.title{flex:1;word-break:break-word}
+.title.completed{ text-decoration:line-through;color:var(--muted) }
+.controls{display:inline-flex;gap:6px}
+.edit-btn, .delete-btn{
+  background:transparent;border:1px solid #e6e6ef;padding:6px 8px;border-radius:6px;cursor:pointer;font-size:13px;
+}
+.delete-btn{border-color:rgba(239,68,68,0.12);color:var(--danger)}
+.note{margin-top:14px;color:var(--muted)}
+.small-input{padding:6px;border-radius:6px;border:1px solid #e6e6ef}
